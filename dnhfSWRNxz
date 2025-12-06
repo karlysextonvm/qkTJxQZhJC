@@ -1,0 +1,19 @@
+```python
+import random
+
+words = ["apple", "banana", "cherry", "date", "elderberry", "fig", "grapefruit"]
+chosen_word = random.choice(words)
+print(chosen_word)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+shuffle_numbers = random.sample(numbers, len(numbers))
+print(shuffle_numbers)
+
+matrix = [[random.randint(1, 9) for _ in range(3)] for _ in range(3)]
+for row in matrix:
+    print(row)
+
+colors = ["red", "blue", "green", "yellow", "purple", "orange"]
+chosen_color = random.choice(colors)
+print(chosen_color)
+```
